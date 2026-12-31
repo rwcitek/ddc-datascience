@@ -15,7 +15,7 @@ You'll be sharing this with the class and introducing yourself. This will be the
 9. You are now in a file editor! You can now create your README file. Include any and all information and answers to questions from the section below.
 10. When you are finished, click on the "commit changes button." In the menu that pops up, click on "commit changes" once more.
 11. Go back to your GitHub profile, you should see your newly created About me page!
-12. Send a link to your GitHub profile (https://github.com/your_username) to your instructors via Slack.
+12. Send a link to your GitHub profile (e.g. https://github.com/your_username) to your instructors via Slack.
 
 
 **Include the following information**
